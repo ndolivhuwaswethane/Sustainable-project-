@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>No Poverty — Front/Back Flyer</title>
+  <style>
+    /* Page sizing for printing: A4 landscape folded or double-sided A5-style */
+    @page { size: A4 landscape; margin: 10mm; }
+    html,body{height:100%;margin:0;font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;}
+    .paper-wrap{display:flex;gap:24px;flex-wrap:wrap;padding:16px}
+    .side{width:48%;box-shadow:0 6px 18px rgba(0,0,0,0.08);border-radius:12px;overflow:hidden;border:1px solid #e6e8eb}
+    .front{background:linear-gradient(180deg,#00a86b 0%, #007a4d 100%);color:#fff;padding:28px;display:flex;flex-direction:column;justify-content:space-between;min-height:420px}
+    .back{background:#fff;color:#0f172a;padding:24px;min-height:420px}
+
+    /* Header */
+    .brand{display:flex;align-items:center;gap:14px}
+    .sdg-circle{width:64px;height:64px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+    .sdg-svg{width:44px;height:44px}
+    h1{font-size:28px;margin:6px 0 0}
+    .tag{font-weight:600;opacity:0.95}
+    .sub{font-size:14px;opacity:0.95;margin-top:8px}
+
+    /* Hero block */
+    .hero{display:grid;grid-template-columns:1fr 120px;gap:18px;align-items:center}
+    .hero-text{font-size:18px;line-height:1.35}
+    .cta{display:inline-block;margin-top:18px;background:#fff;color:#007a4d;padding:12px 18px;border-radius:10px;font-weight:700;text-decoration:none}
+
+    /* Back layout */
+    .grid{display:grid;grid-template-columns: 1fr 1fr;gap:16px}
+    .card{padding:12px;border-radius:10px;border:1px solid #e6e8eb;background:#fbfdff}
+    .stat{font-size:22px;font-weight:800;color:#007a4d}
+    .stat-label{font-size:12px;color:#475569}
+    .photo{width:100%;height:120px;object-fit:cover;border-radius:8px}
+
+    /* Footer */
+    .footer{display:flex;justify-content:space-between;align-items:center;margin-top:12px;padding-top:12px;border-top:1px dashed #e6e8eb}
+    .social{display:flex;gap:10px;align-items:center}
+    .social a{display:inline-block;text-decoration:none;padding:8px;border-radius:8px;border:1px solid #e6e8eb}
+
+    /* Print helpers */
+    @media print{
+      body{background:white}
+      .paper-wrap{gap:0;padding:0}
+      .side{width:50%;box-shadow:none;border:none;border-radius:0}
+    }
+  </style>
+</head>
+<body>
+  <div class="paper-wrap" role="main">
+
+    <!-- FRONT -->
+    <section class="side front" aria-label="Front side - No Poverty campaign">
+      <div>
+        <div class="brand">
+          <div class="sdg-circle" aria-hidden="true">
+            <!-- Simplified SDG 1 icon (white) -->
+            <svg class="sdg-svg" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SDG 1: No Poverty">
+              <circle cx="24" cy="24" r="22" fill="#00A86B" />
+              <g fill="#ffffff">
+                <path d="M24 12c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12S30.627 12 24 12zm0 18c-3.314 0-6-2.686-6-6s2.686-6 6-6 6 2.686 6 6-2.686 6-6 6z"/>
+              </g>
+            </svg>
+          </div>
+          <div>
+            <div class="tag">SDG 1 — No Poverty</div>
+            <h1>End Poverty, Unlock Potential</h1>
+            <div class="sub">A community-driven initiative in Soweto and beyond — raising hope, income and dignity.</div>
+          </div>
+        </div>
+
+        <div style="margin-top:20px" class="hero">
+          <div>
+            <p class="hero-text">Poverty prevents children from learning, families from thriving, and communities from reaching their potential. Join us in practical steps to end poverty: skills training, microfinance, access to basic services and community-led enterprises.</p>
+            <a class="cta" href="#" role="button">Take action today</a>
+          </div>
+          <div aria-hidden="true">
+            <!-- Representative photo placeholder from Unsplash — replace with your own local image for print-quality output -->
+            <img src="https://images.unsplash.com/photo-1512445239391-1b4f65c4a6a2?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Community members working together" style="width:120px;height:120px;border-radius:12px;object-fit:cover;border:4px solid rgba(255,255,255,0.08)"/>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:18px;display:flex;gap:16px;align-items:center">
+        <div style="flex:1">
+          <strong>Our Promise</strong>
+          <p style="margin:6px 0 0;font-size:14px;line-height:1.4">We support livelihoods through training, small-business grants, and by connecting households to social protection programmes. We believe in dignity, agency and measurable impact.</p>
+        </div>
+        <div style="width:110px;text-align:right">
+          <div style="font-size:12px;opacity:0.95">Contact:</div>
+          <div style="font-weight:700;margin-top:6px">info@endpoverty.org</div>
+          <div style="font-size:12px;margin-top:4px">+27 11 555 0123</div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- BACK -->
+    <section class="side back" aria-label="Back side - No Poverty campaign details">
+      <h2 style="margin-top:2px">How you can help — practical steps</h2>
+      <p style="color:#334155;">Below are proven actions that make an impact. Pick one and get involved.</p>
+
+      <div class="grid" style="margin-top:12px">
+        <div class="card">
+          <h3 style="margin:0 0 6px">1. Skill & Training Programmes</h3>
+          <p style="margin:0;font-size:13px;line-height:1.4">Support vocational training for young adults in Soweto — digital literacy, trades and entrepreneurship. Partner with local schools and NGOs to build sustainable pathways to employment.</p>
+        </div>
+
+        <div class="card">
+          <h3 style="margin:0 0 6px">2. Microgrants & Savings Groups</h3>
+          <p style="margin:0;font-size:13px;line-height:1.4">Seed small cooperative businesses and formalize savings groups to increase household resilience against shocks like illness or job loss.</p>
+        </div>
+
+        <div class="card">
+          <h3 style="margin:0 0 6px">3. Advocate for Social Protection</h3>
+          <p style="margin:0;font-size:13px;line-height:1.4">Encourage local government to strengthen social grants, child support, and affordable basic services. Policy change means scale.</p>
+        </div>
+
+        <div class="card">
+          <h3 style="margin:0 0 6px">4. Local Employment Partnerships</h3>
+          <p style="margin:0;font-size:13px;line-height:1.4">Connect businesses with community talent pools and support local procurement to keep value inside communities.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:16px;display:flex;gap:12px;align-items:flex-start">
+        <img src="https://images.unsplash.com/photo-1520975912896-6d7b8f3a2b26?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Local training session" class="photo" style="width:38%;"/>
+        <div style="flex:1">
+          <div style="display:flex;gap:12px;flex-wrap:wrap">
+            <div style="flex:1" class="card">
+              <div class="stat">20%</div>
+              <div class="stat-label">of people lifted above poverty line in pilot projects</div>
+            </div>
+            <div style="flex:1" class="card">
+              <div class="stat">1000+</div>
+              <div class="stat-label">households reached this year</div>
+            </div>
+          </div>
+
+          <p style="margin-top:10px;font-size:13px;line-height:1.4">We measure impact quarterly and publish results. Transparency is central — funds and programmes are audited and community-led committees guide decisions.</p>
+        </div>
+      </div>
+
+      <div class="footer">
+        <div>
+          <strong>Get involved:</strong>
+          <div style="font-size:13px;margin-top:6px">Volunteer • Donate • Partner • Advocate</div>
+        </div>
+        <div class="social" aria-hidden="false">
+          <a href="#" title="Facebook">FB</a>
+          <a href="#" title="Twitter">X</a>
+          <a href="#" title="Instagram">IG</a>
+        </div>
+      </div>
+
+      <p style="font-size:11px;color:#64748b;margin-top:12px">Designed for double-sided printing. Replace the sample photos with high-resolution (300 DPI) local images of Soweto community efforts for print. For best print results: export as PDF from this HTML, select "print on both sides" and "flip on short edge" if your printer supports it.</p>
+
+    </section>
+  </div>
+</body>
+</html>
